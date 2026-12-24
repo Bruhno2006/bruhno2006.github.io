@@ -13,7 +13,7 @@ export default function Loader({nextPath = '/'}) {
     }, 10000);
 
     return () => clearTimeout(timer);
-  }, [navigate]);
+  }, [navigate, nextPath]);
 
   return (
     <div className="loader-container">

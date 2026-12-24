@@ -8,7 +8,6 @@ import { full as emoji, full } from 'markdown-it-emoji';
 import '../style/BlogPost.css';
 import '../style/custom-post-style.css';
 import { ScrollReveal } from '../components/ScrollBehaviour';
-import ErrorPage from './ErrorPage';
 import withBase from '../components/withBase';
 
 const BlogPost = () => {

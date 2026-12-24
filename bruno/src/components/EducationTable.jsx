@@ -3,8 +3,6 @@ import { schools } from "../data/educationData.json";
 import "../style/EducationTable.css"
 import withBase from "./withBase";
 
-const base = import.meta.env.BASE_URL;
-
 function FinishedEducation() {
   return <h4>FINISHED</h4>;
 }
@@ -25,7 +23,7 @@ function EducationTable() {
   const [contentIndex, setContentIndex] = useState(0);
   const totalContents = schools.length;
 
-  const nextContent = () => {
+  const _nextContent = () => {
     setContent(content === totalContents - 1 ? 0 : content + 1);
   }
 

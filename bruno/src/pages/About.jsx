@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react';
 import AppNavbar from '../components/AppNavbar.jsx';
 import AppearanceToggle from '../components/AppearanceToggle.jsx';
 import AppFooter from '../components/AppFooter.jsx';
@@ -7,8 +6,6 @@ import withBase from '../components/withBase.jsx';
 
 function About() {
   const date = new Date().getFullYear();
-
-  const [query, setQuery] = useState("");
 
   return (
     <>

@@ -1,5 +1,5 @@
 import '../style/AppFooter.css';
-import { Link, Mail, Phone } from 'lucide-react';
+import { Link, Mail } from 'lucide-react';
 import { SiGithub } from '@icons-pack/react-simple-icons';
 
 function AppFooter() {

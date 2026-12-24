@@ -5,8 +5,6 @@ import withBase from "../components/withBase";
 import '../style/ProjectHome.css';
 import { Link } from "react-router-dom";
 
-const base = import.meta.env.BASE_URL;
-
 const ProjectHome = () => {
   return (
     <>

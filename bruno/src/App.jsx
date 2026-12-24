@@ -1,4 +1,4 @@
-import ThemeProvider from "./components/ThemeContext";
+import ThemeProvider from "./components/context/ThemeContext";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Loader from "./components/Loader";
 import About from "./pages/About";

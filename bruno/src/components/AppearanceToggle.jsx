@@ -1,11 +1,11 @@
 import { Moon, Cloud, Sun } from "lucide-react";
-import React, { useEffect, useState } from "react";
+import React from "react";
 import "../style/AppearanceToggle.css"
-import { useTheme } from "./ThemeContext";
+import { useTheme } from "./hooks/useTheme";
 
 export default function AppearanceToggle() {
-  const { theme , setTheme } = useTheme(localStorage.getItem("theme"));
-
+  const { theme , setTheme } = useTheme();
+  
   return (
     <div className="toggle-container">
       <div className={`toggle-${theme}`}>

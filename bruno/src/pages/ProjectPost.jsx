@@ -5,7 +5,7 @@ import AppNavbar from "../components/AppNavbar";
 import AppearanceToggle from "../components/AppearanceToggle";
 import AppFooter from "../components/AppFooter";
 import projectposts from "../data/projectsData";
-import { full as emoji, full } from 'markdown-it-emoji';
+import { full as emoji } from 'markdown-it-emoji';
 import '../style/ProjectPost.css';
 import '../style/custom-post-style.css';
 import { ScrollReveal } from '../components/ScrollBehaviour';

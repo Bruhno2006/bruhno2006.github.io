@@ -6,7 +6,7 @@ import withBase from "./withBase";
 
 function ProjectSlider({ data }) {
   const [slide, setSlide] = useState(0);
-  const [counter, setCounter] = useState(0);
+  const [_counter, setCounter] = useState(0);
 
   const nextSlide = () => {
     setSlide(slide === totalSlides - 1 ? 0 : slide + 1);

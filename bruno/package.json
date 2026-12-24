@@ -15,6 +15,7 @@
     "@icons-pack/react-simple-icons": "^13.13.0",
     "@mui/material": "^9.2.0",
     "@radix-ui/themes": "^3.3.0",
+    "buffer": "^6.0.3",
     "front-matter": "^4.0.2",
     "gray-matter": "^4.0.3",
     "lucide-react": "^1.24.0",
@@ -26,7 +27,8 @@
     "react-dom": "^19.2.7",
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.3",
-    "tailwindcss": "^4.3.2"
+    "tailwindcss": "^4.3.2",
+    "vite-plugin-node-polyfills": "^0.2.0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
