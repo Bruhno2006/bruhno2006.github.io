@@ -30,6 +30,8 @@
   --pagination-active-border-colour: unset;
   --blockquote-colour: unset;
   --blockquote-border-colour: unset;
+  --info-card-colour: unset;
+  --info-card-text-colour: unset;
 }
 
 html.dark,
@@ -54,6 +56,8 @@ body.dark {
   --pagination-active-border-colour: #f5f3f3;
   --blockquote-colour: #474747;
   --blockquote-border-colour: #FFFFFF;
+  --info-card-colour: #FFFFFF;
+  --info-card-text-colour: #000000;
 }
 
 html.cloudy,
@@ -78,6 +82,8 @@ body.cloudy {
   --pagination-active-border-colour: #000000;
   --blockquote-colour: #131313;
   --blockquote-border-colour: #FFFFFF;
+  --info-card-colour: #777792;
+  --info-card-text-colour: #000000;
 }
 
 html.light,
@@ -103,6 +109,8 @@ body.light {
   --pagination-active-border-colour: #2667fd;
   --blockquote-colour: #ABC4FF;
   --blockquote-border-colour: #5184fc;
+  --info-card-colour: #ABC4FF;
+  --info-card-text-colour: #EDF2FB;
 }
 
 html,
@@ -326,7 +334,7 @@ p {
   padding-top: 1.5rem;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
-  gap: 10rem;
+  gap: 2rem;
   justify-content: space-evenly;
 }
 

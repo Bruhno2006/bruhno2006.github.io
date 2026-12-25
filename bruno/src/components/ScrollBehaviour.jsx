@@ -14,6 +14,10 @@ const animationVariants = {
     hidden: { y: 300, opacity: 0 },
     visible: { y: 0, opacity: 1 },
   },
+  "rise-above": {
+    hidden: { y: -300, opacity: 0},
+    visible: { y: 0, opacity: 1 },
+  }
 };
 
 export function ScrollReveal({ children, variant, amount = 0.2, duration = 0.8, minWidth = 768 }) {

@@ -1,6 +1,6 @@
 @media (max-width: 1000px) {
   .home-page-opener {
-    margin-bottom: 7rem !important;
+    margin-bottom: 5rem !important;
   }
 
   .home-page-main section {
@@ -59,7 +59,7 @@
   align-items: center;
   flex-direction: column;
   margin: 5rem;
-  margin-bottom: 12rem;
+  margin-bottom: 7rem;
 }
 
 .home-page-opener h1 {
@@ -74,78 +74,53 @@
   line-height: normal;
 }
 
-.home-page-contact {
-  font-weight: 800;
-  font-display: block;
-}
-
 .home-page-main a {
   text-transform: uppercase;
 }
 
-.home-page-main section {
-  display: flex;
-  align-items: flex-start;
+.floating-area {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10rem;
+}
+
+.floating-section {
+  font-size: 1.5rem;
+}
+
+.floating-element {
   position: relative;
-  gap: 1rem;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.home-page-section-title {
-  font-size: 2.5rem;
-  font-weight: 800;
-  text-align: center;
-  white-space: nowrap;
-  letter-spacing: 1px;
-  margin-left: 0;
-  height: 100%;
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-  word-break: normal;
-}
-
-.home-page-paragraph {
-  text-align: inherit;
-  margin: 0;
-  padding: 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.home-page-paragraph p {
-  font-size: 1rem;
-}
-
-.home-page-main .project-slider {
-  margin-bottom: 2.5rem;
-}
-
-.about,
-.projects {
-  flex-direction: row;
-  text-align: left;
-}
-
-.education,
-.blog {
-  flex-direction: row-reverse;
-  text-align: right;
-}
-
-.about .home-page-paragraph,
-.projects .home-page-paragraph {
-  border-left: 4px solid var(--border-colour);
-}
-
-.education .home-page-paragraph,
-.blog .home-page-paragraph {
-  border-right: 4px solid var(--border-colour);
-}
-
-.home-page-paragraph a {
+  display: inline-block;
+  color: var(--link-colour);
   text-decoration: none;
-  color: var(--text-colour);
-  font-weight: 700;
+  font-weight: 500;
+  transition: transform 0.2s ease-out;
+}
+
+.floating-element:hover,
+.floating-element:focus-visible {
+  transform: scale(1.2);
+}
+
+.floating-box {
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  padding: 10px;
+  background-color: var(--info-card-colour); 
+  color: var(--info-card-text-colour);
+  font-size: 1rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.floating-element:hover .floating-box,
+.floating-element:focus-visible .floating-box {
+  opacity: 1;
+  visibility: visible;
 }
