@@ -20,7 +20,7 @@ function ProjectLogo({ data }) {
   }
 
   return (
-    <div>
+    <div className="project-title-container">
       <img className='project-logo' src={withBase(data.logo)} alt={data.title} />
       <h1 className='project-title'>{data.title}</h1>
     </div>

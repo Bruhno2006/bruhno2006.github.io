@@ -88,6 +88,12 @@
   animation: opacity-up 1.5s 1;
 }
 
+.project-title-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .project-title {
   display: none;
   font-size: 3.5em;
