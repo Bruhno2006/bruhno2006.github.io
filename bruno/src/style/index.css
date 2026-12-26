@@ -147,7 +147,11 @@ body {
   }
 
   .home-page-main {
-    gap: 2rem !important;
+    gap: 5rem !important;
+  }
+
+  .description {
+    font-size: 14.5px !important;
   }
 }
 
@@ -197,7 +201,7 @@ main {
   display: flex;
   flex-direction: column;
   margin: auto;
-  max-width: 60rem;
+  max-width: 90rem;
   padding-left: 2rem;
   padding-right: 2rem;
   padding-top: 5rem;
@@ -216,10 +220,11 @@ main .top-heading {
 main img {
   display: block;
   position: relative;
-  max-width: 100%;
+  max-width: 2000px;
   object-fit: cover;
   outline: var(--border-colour) solid 5px;
-  margin: 2rem auto 2rem auto;
+  margin: 2rem 0;
+  width: 100%;
 }
 
 blockquote {
@@ -334,7 +339,7 @@ p {
   padding-top: 1.5rem;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
-  gap: 2rem;
+  gap: 3.5rem;
   justify-content: space-evenly;
 }
 

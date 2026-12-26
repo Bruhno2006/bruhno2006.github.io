@@ -15,12 +15,12 @@
 @media (max-width: 1600px) {
   .slide-right {
     opacity: 0.5;
-    right: 30% !important;
+    right: 20% !important;
   }
 
   .slide-left {
     opacity: 0.5;
-    left: 30% !important;
+    left: 20% !important;
   }
 
   .slide-left2 {
@@ -40,8 +40,13 @@
   }
 
   .slide-image {
-    width: 250px !important;
     height: 150px !important;
+  }
+}
+
+@media (max-width: 1000px) {
+  .slide-description {
+    font-size: 12px !important;
   }
 }
 
@@ -80,28 +85,28 @@
 
 .slide-left {
   z-index: 2;
-  left: 35%;
+  left: 25%;
   opacity: 0.9;
   pointer-events: none;
 }
 
 .slide-left2 {
   z-index: 1;
-  left: 25%;
+  left: 15%;
   opacity: 0.5;
   pointer-events: none;
 }
 
 .slide-right {
   z-index: 2;
-  right: 35%;
+  right: 25%;
   opacity: 0.9;
   pointer-events: none;
 }
 
 .slide-right2 {
   z-index: 1;
-  right: 25%;
+  right: 15%;
   opacity: 0.5;
   pointer-events: none;
 }
@@ -128,6 +133,7 @@
   color: var(--text-colour);
   overflow: scroll;
   max-height: 150px;
+  font-size: 15px;
 }
 
 .slide-container:hover {
@@ -144,11 +150,11 @@
 }
 
 .arrow-left {
-  left: 20em;
+  left: 10em;
 }
 
 .arrow-right {
-  right: 20em;
+  right: 10em;
 }
 
 .indicators {
@@ -186,4 +192,5 @@
   max-width: 100%;
   width: 500px;
   height: 200px;
+  margin: 0;
 }

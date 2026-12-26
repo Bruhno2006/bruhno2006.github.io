@@ -1,51 +1,26 @@
 @media (max-width: 1000px) {
+  .floating-area {
+    grid-template-columns: repeat(1, 1fr) !important;
+    grid-template-rows: repeat(1, 1fr) !important;
+    gap: 5rem !important;
+  }
+
   .home-page-opener {
-    margin-bottom: 5rem !important;
-  }
-
-  .home-page-main section {
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-    gap: 1.5rem !important;
-  }
-
-  .home-page-main section .home-page-section-title {
-    text-align: center !important;
-    margin: 20px !important;
-  }
-
-  .home-page-main section p {
     margin: 0 !important;
   }
 
   .home-page-opener h1 {
-    font-size: 5rem !important;
-    line-height: 2.5cm !important;
-  }
-
-  .about .home-page-paragraph,
-  .projects .home-page-paragraph {
-    border-top: 4px solid var(--border-colour);
-    border-left: none !important;
-  }
-
-  .education .home-page-paragraph,
-  .blog .home-page-paragraph {
-    border-top: 4px solid var(--border-colour);
-    border-right: none !important;
+    font-size: 3.5rem !important;
+    line-height: 1.5cm !important;
   }
 }
 
 @media (max-width: 500px) {
   .home-page-opener {
-    font-size: 2.5rem !important;
+    font-size: 1.5rem !important;
     margin-top: 0.5rem !important;
     margin-bottom: 0.5rem !important;
-  }
-
-  .home-page-section-title {
-    font-size: 2rem !important;
+    line-height: 1.5cm !important;
   }
 }
 
@@ -64,7 +39,7 @@
 
 .home-page-opener h1 {
   margin: 0;
-  font-size: 10rem;
+  font-size: 5rem;
   line-height: normal;
 }
 
@@ -105,14 +80,14 @@
 
 .floating-box {
   position: absolute;
-  bottom: 125%;
+  top: 125%;
   left: 50%;
   transform: translateX(-50%);
   width: 200px;
-  padding: 10px;
+  padding: 5px;
   background-color: var(--info-card-colour); 
   color: var(--info-card-text-colour);
-  font-size: 1rem;
+  font-size: 12px;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;

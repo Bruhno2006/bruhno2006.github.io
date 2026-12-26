@@ -30,9 +30,8 @@ export default function Home() {
                 <div key={link.to} className="floating-section">
                   <Link to={link.to} className="floating-element">
                     {link.label}
-                    <div className="floating-box" id="info-section">{link.info}</div>
+                    <div className="floating-box">{link.info}</div>
                   </Link>
-
                 </div>
               )
             })}

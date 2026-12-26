@@ -3,7 +3,7 @@ title: "Holy Shit, I think I'm seeing Double!?"
 logo: "seeing-double.png"
 date: "23 December 2026"
 image: "https://placehold.co/500x200"
-intro: "Acting as a career is a taxing process that requires skill, range, and experience for actors to properly \"get into character\". So it's understandable that actors usually focus on developing and portraying one role in a film but some dared to handle... multiple!?"
+intro: "Did you know that there are actors who're willing to play as multiple characters!? In this article, I will be exploring actors who have the skill to perfectly portray seperate individuals in movies."
 type: "reelhouse"
 subtitle: "Article for Reelhouse Issue 7"
 ---
