@@ -11,13 +11,14 @@
   --max_height: 0;
 
   --navbar-background-image: url("/assets/darkclouds.png");
+  --navbar-content-colour: unset;
+  --navbar-content-hover-colour: unset;
   --primary-colour: unset;
   --text-colour: unset;
   --border-colour: unset;
   --indicator-colour: unset;
   --indicator-inactive-colour: unset;
   --link-colour: unset;
-  --link-visited-colour: unset;
   --shadow-colour: unset;
   --loader-dot-colour: unset;
   --loader-dot-text-colour: unset;
@@ -37,80 +38,85 @@
 html.dark,
 body.dark {
   --navbar-background-image: url("/assets/space-background.jpg");
-  --primary-colour: #000000;
+  --navbar-content-colour: #F4F4F6;
+  --navbar-content-hover-colour: #FFD27D;
+  --primary-colour: #0b0d12;
+  --secondary-colour: #F4F4F6;
   --text-colour: #F4F4F6;
-  --border-colour: #ffffff;
-  --indicator-colour: #E6E6E9;
+  --border-colour: #2d313d;
+  --indicator-colour: #FFD27D;
   --indicator-inactive-colour: #474747;
-  --link-colour: #E6E6E9;
-  --link-visited-colour: #474747;
-  --shadow-colour: #777792;
-  --loader-dot-colour: #F4F4F6;
-  --loader-dot-text-colour: #000000;
-  --pagination-background-colour: #252525;
+  --link-colour: #a8c7fa;
+  --shadow-colour: #000000b3;
+  --loader-dot-colour: #FFD27D;
+  --loader-dot-text-colour: #F4F4F6;
+  --pagination-background-colour: #1a1d24;
   --pagination-text-colour: #F4F4F6;
-  --pagination-border-colour: #65657b;
-  --pagination-hover-colour: #bdc006;
-  --pagination-active-background-colour: #e8eb64;
-  --pagingation-active-text-colour: #000000;
-  --pagination-active-border-colour: #f5f3f3;
-  --blockquote-colour: #474747;
-  --blockquote-border-colour: #FFFFFF;
-  --info-card-colour: #FFFFFF;
-  --info-card-text-colour: #000000;
+  --pagination-border-colour: #3a3f4f;
+  --pagination-hover-colour: #2d313d;
+  --pagination-active-background-colour: #FFD27D;
+  --pagingation-active-text-colour: #0b0d12;
+  --pagination-active-border-colour: #FFD27D;
+  --blockquote-colour: #151820;
+  --blockquote-border-colour: #FFD27D;
+  --info-card-colour: #12141a;
+  --info-card-text-colour: #F4F4F6;
 }
 
 html.cloudy,
 body.cloudy {
   --navbar-background-image: url("/assets/darkclouds.png");
+  --navbar-content-colour: #F4F4F6;
+  --navbar-content-hover-colour: #9fb3c8;
   --primary-colour: #2e2d2d;
+  --secondary-colour: #acafb1;
   --text-colour: #F4F4F6;
-  --border-colour: #000000;
-  --indicator-colour: #4B545A;
-  --indicator-inactive-colour: #F4F6F7;
-  --link-colour: #F4F4F6;
-  --link-visited-colour: #828283;
-  --shadow-colour: #F4F4F6;
+  --border-colour: #2b3137;
+  --indicator-colour: #d6e1fa;
+  --indicator-inactive-colour: #4B545A;
+  --link-colour: #b8d0eb;
+  --shadow-colour: #0000008c;
   --loader-dot-colour: #777792;
-  --loader-dot-text-colour: #000000;
-  --pagination-background-colour: #586B79;
-  --pagination-text-colour: #1E2429;
-  --pagination-border-colour: #C1CCD2;
-  --pagination-hover-colour: #d6e1fa;
-  --pagination-active-background-colour: #3b4146;
+  --loader-dot-text-colour: #F4F4F6;
+  --pagination-background-colour: #3b4146;
+  --pagination-text-colour: #F4F4F6;
+  --pagination-border-colour: #586B79;
+  --pagination-hover-colour: #4B545A;
+  --pagination-active-background-colour: #586B79;
   --pagingation-active-text-colour: #EDF2FB;
-  --pagination-active-border-colour: #000000;
+  --pagination-active-border-colour: #C1CCD2;
   --blockquote-colour: #131313;
-  --blockquote-border-colour: #FFFFFF;
-  --info-card-colour: #777792;
-  --info-card-text-colour: #000000;
+  --blockquote-border-colour: #acafb1;
+  --info-card-colour: #3a434d;
+  --info-card-text-colour: #F4F4F6;
 }
 
 html.light,
 body.light {
   --navbar-background-image: url("/assets/sky-background.jpg");
-  --primary-colour: #EDF2FB;
-  --secondary-colour: #E2EAFC;
-  --text-colour: #000000;
-  --border-colour: #ABC4FF;
-  --indicator-colour: #072d85;
-  --indicator-inactive-colour: #ABC4FF;
-  --link-colour: #5184fc;
-  --link-visited-colour: #143788;
-  --shadow-colour: #000000b0;
-  --loader-dot-colour: #ABC4FF;
-  --loader-dot-text-colour: #000000;
-  --pagination-background-colour: #EDF2FB;
-  --pagination-text-colour: #000000;
-  --pagination-border-colour: #5184fc;
-  --pagination-hover-colour: #9ebcf5;
-  --pagination-active-background-colour: #072d85;
-  --pagingation-active-text-colour: #EDF2FB;
-  --pagination-active-border-colour: #2667fd;
-  --blockquote-colour: #ABC4FF;
-  --blockquote-border-colour: #5184fc;
-  --info-card-colour: #ABC4FF;
-  --info-card-text-colour: #EDF2FB;
+  --navbar-content-colour: #2f3842;
+  --navbar-content-hover-colour: #043286;
+  --primary-colour: #6e93b0;
+  --secondary-colour: #eead4b;
+  --text-colour: #252c33;
+  --border-colour: #cfd6de;
+  --indicator-colour: #043286;
+  --indicator-inactive-colour: #cacdcf;
+  --link-colour: #a6343e;
+  --shadow-colour: #00000026;
+  --loader-dot-colour: #043286;
+  --loader-dot-text-colour: #252c33;
+  --pagination-background-colour: #e8eef3;
+  --pagination-text-colour: #2f3842;
+  --pagination-border-colour: #c5cfd9;
+  --pagination-hover-colour: #d4e0eb;
+  --pagination-active-background-colour: #043286;
+  --pagingation-active-text-colour: #ecf1f6;
+  --pagination-active-border-colour: #043286;
+  --blockquote-colour: #f3ece4;
+  --blockquote-border-colour: #c98a32;
+  --info-card-colour: #efe6dc;
+  --info-card-text-colour: #5c432e;
 }
 
 html,
@@ -341,6 +347,16 @@ p {
   padding-right: 0.5rem;
   gap: 3.5rem;
   justify-content: space-evenly;
+  min-height: 100dvh;
+}
+
+.filter-effect {
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(transparent 60%, black);
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 3;
 }
 
 .white-space {

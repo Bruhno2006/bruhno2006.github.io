@@ -24,7 +24,7 @@
 
   .hamburger-nav-links a {
     text-decoration: none;
-    color: var(--text-colour);
+    color: var(--navbar-content-colour);
     font-size: 20px;
     font-weight: 700;
     display: inline-block;
@@ -34,6 +34,7 @@
 
   .hamburger-nav-links a:hover {
     transform: scale(1.2);
+    color: var(--navbar-content-hover-colour);
   }
 
   .hamburger-icon {
@@ -93,7 +94,7 @@
 }
 
 .website-title {
-  color: var(--text-colour);
+  color: var(--navbar-content-colour);
   text-transform: uppercase;
   border: none;
   font-size: 2rem;
@@ -103,6 +104,7 @@
 .website-title:hover {
   animation: 0.25s ease-in 0s 1 hover-selection;
   animation-fill-mode: forwards;
+  color: var(--navbar-content-hover-colour);
 }
 
 .nav-links {
@@ -119,7 +121,7 @@
   padding: 14px 16px;
   text-decoration: none;
   font-size: 20px;
-  color: var(--text-colour);
+  color: var(--navbar-content-colour);
   font-family: fantasy;
   font-weight: 700;
 }
@@ -127,6 +129,7 @@
 .nav-links a:hover {
   animation: 0.25s ease-in 0s 1 hover-selection;
   animation-fill-mode: forwards;
+  color: var(--navbar-content-hover-colour);
 }
 
 .hamburger-menu,

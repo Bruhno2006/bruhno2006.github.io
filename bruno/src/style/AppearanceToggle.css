@@ -112,16 +112,16 @@
 }
 
 .dark-mode {
-  background-color: var(--dark-mode-button-colour);
-  color: var(--dark-mode-button-icon-colour);
+  background-color: var(--primary-colour);
+  color: var(--secondary-colour);
 }
 
 .light-mode {
-  background-color: var(--light-mode-button-colour);
-  color: var(--light-mode-buttton-icon-colour);
+  background-color: var(--primary-colour);
+  color: var(--secondary-colour);
 }
 
 .cloudy-mode {
-  background-color: var(--cloudy-mode-button-colour);
-  color: var(--cloudy-mode-button-icon-colour);
+  background-color: var(--primary-colour);
+  color: var(--secondary-colour);
 }

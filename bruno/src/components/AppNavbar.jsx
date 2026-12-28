@@ -48,8 +48,8 @@ function AppNavbar() {
           </ul>
         </nav>
         <a className="hamburger-icon" onClick={toggleMenu}>
-          <Menu size="45px" stroke="var(--text-colour)" style={{ display: isOpen ? 'none' : 'block' }} />
-          <X size="45px" stroke="var(--text-colour)" style={{ display: isOpen ? 'block' : 'none' }} />
+          <Menu size="45px" stroke="var(--navbar-content-colour)" style={{ display: isOpen ? 'none' : 'block' }} />
+          <X size="45px" stroke="var(--navbar-content-colour)" style={{ display: isOpen ? 'block' : 'none' }} />
         </a>
       </div>
     </>

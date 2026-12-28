@@ -14,7 +14,7 @@ export default function Home() {
 
   return (
     <>
-      <AppNavbar />
+      <div className="filter-effect" />
       <AppearanceToggle />
       <main className="home-page-main" style={{ overflowX: "hidden" }}>
         {/* Replace home-page-opener with a custom SVG logo*/}
