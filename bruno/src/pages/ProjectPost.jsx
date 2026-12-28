@@ -11,6 +11,7 @@ import '../style/custom-post-style.css';
 import { ScrollReveal } from '../components/ScrollBehaviour';
 import ErrorPage from './ErrorPage';
 import withBase from '../components/withBase';
+import FilterEffect from '../components/FilterEffect';
 
 function ProjectLogo({ data }) {
   if (!data.logo) {
@@ -49,6 +50,7 @@ const ProjectPost = () => {
 
   return (
     <>
+      <FilterEffect />
       <AppNavbar />
       <AppearanceToggle />
       <main className="project-main content-rise-below">

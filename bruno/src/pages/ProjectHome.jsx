@@ -1,6 +1,7 @@
 import AppearanceToggle from "../components/AppearanceToggle";
 import AppFooter from "../components/AppFooter";
 import AppNavbar from "../components/AppNavbar";
+import FilterEffect from "../components/FilterEffect";
 import withBase from "../components/withBase";
 import '../style/ProjectHome.css';
 import { Link } from "react-router-dom";
@@ -8,6 +9,7 @@ import { Link } from "react-router-dom";
 const ProjectHome = () => {
   return (
     <>
+      <FilterEffect />
       <AppNavbar />
       <AppearanceToggle />
       <main className="project-home-main">

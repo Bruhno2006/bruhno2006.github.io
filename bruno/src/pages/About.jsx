@@ -6,12 +6,14 @@ import withBase from '../components/withBase.jsx';
 import EducationTable from "../components/EducationTable.jsx";
 import ProjectSlider from "../components/ProjectSlider.jsx"
 import projectposts from "../data/projectsData.js";
+import FilterEffect from '../components/FilterEffect.jsx';
 
 function About() {
   const date = new Date().getFullYear();
 
   return (
     <>
+      <FilterEffect />
       <AppNavbar />
       <AppearanceToggle />
       <main>
@@ -36,9 +38,9 @@ function About() {
             <p className="description">W PC-setup, 10/10</p>
           </section>
         </ScrollReveal>
-        <ProjectSlider data={projectposts}/>
+        <ProjectSlider data={projectposts} />
       </main>
-      
+
       <AppFooter />
     </>
   );

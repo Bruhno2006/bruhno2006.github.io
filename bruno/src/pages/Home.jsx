@@ -3,6 +3,7 @@ import AppearanceToggle from '../components/AppearanceToggle.jsx';
 import '../style/Home.css';
 import { ScrollReveal } from '../components/ScrollBehaviour.jsx';
 import { Link } from "react-router-dom";
+import FilterEffect from '../components/FilterEffect.jsx';
 
 export default function Home() {
   const NAV_LINKS = [
@@ -14,7 +15,7 @@ export default function Home() {
 
   return (
     <>
-      <div className="filter-effect" />
+      <FilterEffect />
       <AppearanceToggle />
       <main className="home-page-main" style={{ overflowX: "hidden" }}>
         {/* Replace home-page-opener with a custom SVG logo*/}

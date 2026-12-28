@@ -6,6 +6,7 @@ import Pagination from "../components/Pagination.jsx";
 import projectposts from "../data/projectsData.js";
 import ProjectCard from "../components/ProjectCard.jsx";
 import '../style/ProjectPages.css';
+import FilterEffect from "../components/FilterEffect.jsx";
 
 const ReelhouseProjects = () => {
   const [currentPage, setCurrentPage] = useState(1);
@@ -19,6 +20,7 @@ const ReelhouseProjects = () => {
 
   return (
     <>
+      <FilterEffect />
       <AppNavbar />
       <AppearanceToggle />
       <main className="project-home-main">

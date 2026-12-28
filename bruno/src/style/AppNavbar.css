@@ -67,7 +67,7 @@
 
 .top {
   top: 0;
-  z-index: 1000;
+  z-index: 1;
   anchor-name: --navbar-container;
   margin: 0;
   background-image: var(--navbar-background-image);
@@ -77,6 +77,7 @@
   background-color: var(--primary-colour);
   border: 5px solid var(--border-colour);
   box-sizing: border-box;
+  position: relative;
 }
 
 .top-menu {

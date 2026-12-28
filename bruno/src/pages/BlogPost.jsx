@@ -9,6 +9,7 @@ import '../style/BlogPost.css';
 import '../style/custom-post-style.css';
 import { ScrollReveal } from '../components/ScrollBehaviour';
 import withBase from '../components/withBase';
+import FilterEffect from '../components/FilterEffect';
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -32,6 +33,7 @@ const BlogPost = () => {
 
   return (
     <>
+      <FilterEffect />
       <AppNavbar />
       <AppearanceToggle />
       <main className="blog-main">

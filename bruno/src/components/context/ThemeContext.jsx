@@ -11,6 +11,10 @@ export default function ThemeProvider({ children }) {
     return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
   });
 
+  const [crt, setCrt] = useState(
+    () => localStorage.getItem("crt-display") || "off"
+  );
+
   useEffect(() => {
     const root = document.documentElement;
     root.classList.toggle("dark", theme === "dark");
@@ -24,6 +28,11 @@ export default function ThemeProvider({ children }) {
     document.body.classList.add(theme);
     localStorage.setItem("theme", theme);
   }, [theme]);
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-crt", crt);
+    localStorage.setItem("crt-display", crt);
+  }, [crt]);
 
   useEffect(() => {
     const handleStorageChange = (e) => {
@@ -42,6 +51,10 @@ export default function ThemeProvider({ children }) {
     }
   };
 
+  const toggleCrt = () => {
+    setCrt((prev) => (prev === "on" ? "off" : "on"));
+  };
+
   const cycleTheme = () => {
     setThemeState((prevTheme) => {
       const currentIndex = COLOUR_THEMES.indexOf(prevTheme);
@@ -51,7 +64,7 @@ export default function ThemeProvider({ children }) {
   };
 
   return (
-    <ThemeContext.Provider value={{ theme, setTheme, cycleTheme, themes: COLOUR_THEMES }}>
+    <ThemeContext.Provider value={{ theme, setTheme, cycleTheme, themes: COLOUR_THEMES, crt, toggleCrt }}>
       {children}
     </ThemeContext.Provider>
   );

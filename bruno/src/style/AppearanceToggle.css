@@ -50,7 +50,8 @@
 
 .dark-mode,
 .cloudy-mode,
-.light-mode {
+.light-mode,
+.crt-display-toggle {
   margin: 3px;
   padding: 10px;
   cursor: pointer;
@@ -80,7 +81,8 @@
 
 .toggle-container:hover .dark-mode,
 .toggle-container:hover .cloudy-mode,
-.toggle-container:hover .light-mode {
+.toggle-container:hover .light-mode,
+.toggle-container:hover .crt-display-toggle {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
@@ -90,7 +92,8 @@
 @media (pointer: coarse) {
   .dark-mode,
   .cloudy-mode,
-  .light-mode {
+  .light-mode,
+  .crt-display-toggle {
     opacity: 1 !important;
     visibility: visible !important;
     display: block;
@@ -105,7 +108,8 @@
   .cloudy-mode.light-active,
   .cloudy-mode.cloudy-active,
   .cloudy-mode.dark-active,
-  .is-active {
+  .is-active,
+  .crt-display-toggle {
     display: block !important;
     pointer-events: none !important;
   }

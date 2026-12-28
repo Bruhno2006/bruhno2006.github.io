@@ -5,6 +5,7 @@ import AppearanceToggle from '../components/AppearanceToggle.jsx';
 import AppFooter from '../components/AppFooter.jsx';
 import BlogCard from '../components/BlogCard.jsx';
 import Pagination from '../components/Pagination.jsx';
+import FilterEffect from '../components/FilterEffect.jsx';
 import '../style/BlogHome.css';
 
 const BlogHome = () => {
@@ -17,6 +18,7 @@ const BlogHome = () => {
 
   return (
     <>
+      <FilterEffect />
       <AppNavbar />
       <AppearanceToggle />
       <main className="blog-main">
