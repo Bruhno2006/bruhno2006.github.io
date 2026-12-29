@@ -108,8 +108,7 @@
   .cloudy-mode.light-active,
   .cloudy-mode.cloudy-active,
   .cloudy-mode.dark-active,
-  .is-active,
-  .crt-display-toggle {
+  .is-active {
     display: block !important;
     pointer-events: none !important;
   }
