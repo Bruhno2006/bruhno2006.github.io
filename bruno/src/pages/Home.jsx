@@ -1,4 +1,3 @@
-import AppNavbar from '../components/AppNavbar.jsx';
 import AppearanceToggle from '../components/AppearanceToggle.jsx';
 import '../style/Home.css';
 import { ScrollReveal } from '../components/ScrollBehaviour.jsx';

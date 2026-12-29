@@ -1,5 +1,4 @@
 import { Moon, Cloud, Sun, Tv, X } from "lucide-react";
-import React, { useEffect, useState } from "react";
 import "../style/AppearanceToggle.css"
 import { useTheme } from "./hooks/useTheme";
 
