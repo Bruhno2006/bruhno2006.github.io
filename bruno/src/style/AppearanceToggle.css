@@ -129,3 +129,8 @@
   background-color: var(--primary-colour);
   color: var(--secondary-colour);
 }
+
+.crt-display-toggle {
+  background-color: var(--primary-colour);
+  color: var(--secondary-colour);
+}
